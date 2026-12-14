@@ -1,0 +1,13 @@
+{
+  "name": "personal-knowledge-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A personal knowledge library built on the original desktop pinboard app.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "latest"
+  }
+}

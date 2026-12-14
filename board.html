@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7ed">
+  <title>My Little Nook · Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="board-page">
+  <main class="board-app">
+    <div id="quoteBubble" class="nook-quote" aria-live="polite" aria-label="Rotating motivational quote">
+      <div class="quote-kicker">A LITTLE REMINDER ✿</div>
+      <div id="quoteText"></div>
+      <div id="quoteControls"><button onclick="editQuotes()" title="Edit quotes" aria-label="Edit quotes">✎</button></div>
+    </div>
+    <header class="board-page-header">
+      <a class="nook-brand" href="index.html" aria-label="Back to My Little Nook">
+        <span class="nook-brand-mark">✿</span>
+        <span><small>MY LITTLE NOOK</small><strong>Creative corner</strong></span>
+      </a>
+      <div class="board-heading-wrap">
+        <div class="eyebrow">YOUR COLLECTION, YOUR CANVAS</div>
+        <h1 id="boardHeading">Collection</h1>
+      </div>
+      <a class="back-to-library" href="index.html">← All collections</a>
+    </header>
+
+    <section class="board-toolbar" aria-label="Board tools">
+      <div class="toolbar-main-actions">
+        <button class="board-tool-button board-tool-primary" onclick="addTextCard()">＋ Text card</button>
+        <button class="board-tool-button" onclick="addTodoCard()">☑ To-do card</button>
+      </div>
+      <div class="toolbar-divider"></div>
+      <div class="toolbar-size-controls">
+        <label>Width <input id="boardWidth" type="number" value="1000" min="400" max="5000"></label>
+        <label>Height <input id="boardHeight" type="number" value="700" min="300" max="5000"></label>
+        <button class="board-tool-button board-tool-quiet" onclick="resizeBoard()">Apply size</button>
+      </div>
+      <div class="toolbar-divider"></div>
+      <div class="toolbar-view-controls">
+        <button class="board-tool-button zoom-button" onclick="zoomOut()" aria-label="Zoom out">−</button>
+        <span class="zoom-label">ZOOM</span>
+        <button class="board-tool-button zoom-button" onclick="zoomIn()" aria-label="Zoom in">＋</button>
+        <input id="searchBox" class="board-search" type="search" placeholder="⌕ Find a card..." aria-label="Search cards">
+      </div>
+    </section>
+
+    <div class="board-tip"><span>✦</span> Drag cards around, resize them, and connect ideas with little threads. Double-click an empty spot to add a card.</div>
+    <section id="boardContainer" class="board-stage">
+      <div id="board"></div>
+    </section>
+    <footer class="board-footer"><span>MAKE A LITTLE MESS. FIND A BIG IDEA. ✿</span><a href="index.html">Back to your nook</a></footer>
+  </main>
+
+  <script src="board.js"></script>
+  <script src="quotes.js"></script>
+</body>
+</html>
